@@ -15,7 +15,7 @@
 
 - `docs/specs/2026-11-10-restaurant-visits-design.md`: numbered decisions. Add new behaviour there as a new numbered decision.
 - `PRODUCT.md`: product principles.
-- `DESIGN.md` and `.impeccable/`: the visual system.
+- `DESIGN.md`: the visual system.
 
 ## Architecture
 
